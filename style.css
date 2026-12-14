@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6edf5;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 350px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #34495e;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    display: inline-block;
+    width: 65px;
+}
+
+form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #8baacb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
